@@ -1,20 +1,27 @@
-<img src="./assets/masthead.jpg" alt="" width="1200">
+![juru-maker. The comeback is real.](./assets/respawn.jpg)
 
-# juru-maker.
+*I know this checkpoint. This time, I brought the trace.*
 
-**Perangkat lunak untuk layanan publik dan pekerjaan sehari-hari.**
+## About
 
-Saya memakai AI untuk menguji ide dan menimbang risiko serta biaya sebelum mengotomasi proses. Saya mengutamakan keputusan yang bisa diperiksa dan sistem yang mudah dirawat.
+I build tools for public websites and networks. When a page stalls, I want to know where the time went. The most useful answer is one another person can test.
 
-## Proyek pilihan
+## Principles
 
-**[PA SINOVA Starter Kit](https://github.com/kang-devlp/pa-wordpress-sinova-starter)**  
-Paket WordPress untuk situs Pengadilan Agama. Pengembangan aktif ada di `kang-devlp`. [Arsip generasi awal](https://github.com/zhayyn/pa-wordpress-sinova-starter).
+- **Keep a checkpoint.** Leave a working state you can return to.
+- **Study the last run.** Reproduce the failure while the evidence is fresh.
+- **Earn the next level.** Carry one tested change into the next attempt.
 
-**[Juru Website](https://github.com/zhayyn/juru-website)**  
-Pengukuran kinerja, aksesibilitas, dan kualitas teknis website umum serta peradilan agama.
+## Selected work
 
-**[Juru Speedtest](https://github.com/zhayyn/juru-speedtest)**  
-Uji kecepatan internet dan latensi, termasuk saat koneksi sedang digunakan.
+**[PA SINOVA Starter Kit](https://github.com/kang-devlp/pa-wordpress-sinova-starter)**
 
-[Lihat semua repositori →](https://github.com/zhayyn?tab=repositories)
+WordPress tools for the people who publish hearing schedules and service information at Indonesia’s religious courts. [Project archive](https://github.com/zhayyn/pa-wordpress-sinova-starter).
+
+**[Juru Website](https://github.com/zhayyn/juru-website)**
+
+Measure page speed and accessibility, then follow the results back to the checks that produced them.
+
+**[Juru Speedtest](https://github.com/zhayyn/juru-speedtest)**
+
+See what happens to latency during a download. Compare connections before and after a change.
