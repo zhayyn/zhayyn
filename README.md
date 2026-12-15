@@ -1,6 +1,6 @@
 ![juru-maker. The comeback is real.](./assets/respawn.jpg)
 
-# M. Agus Hayyudin — `juru-maker.`
+# juru-maker. — `@zhayyn`
 
 **Semarang, Indonesia** · **AI-Augmented Systems Analyst** · *IT Infrastructure, Web Engineering & AI Automation*
 
